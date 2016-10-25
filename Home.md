@@ -25,7 +25,6 @@ The scope of this system is to keep track of soccer teams, their players, inform
 Use Case Diagram
 ---------------
 
-https://gm1.ggpht.com/rsrJPOFAhzsz1nn3y7lHWjp2uKIPiipj-nl5x2vV15OmEkMd73XhAD2mZxgF5oC8nh_22uAgKqxYP7BNB-PcWeu6EKNxR_q93TEgHqKqBcb6yJImcIyFMersPc8nW6RsYMWf1zUUaYQfMvK-t_dzwangQ8aWdlWEO0gKqt-jUWgBGrVMiymjFHkd8cVI72N5QO2rivoqypGlXwDxlcRwh27N11i6BzoZ7JuzzJqhNO12dU_GDET6vTJLPNIYaAlRefyEj9f9RlVcwXNDjy7iMUq6k9fhAptIojGhD2jojwKAvf4qUcHyJ_CoMs16hd-AlY-iF0jPlJGkye9xBHlJl4MpUpNsgLpn-ThHO3oBnZm6PWmwfgPcTFmh_v5-PmFlfvBgLJwbdr87Ir7JOtAKe6O9g7wueqjI_SfIAhW1fvAxyy5In0HKtWcwlZtHTRZUHmbVT3E7At20UShrXS1BewvS9SbQxxFUQFfzHh5BzhDydOQP7-rXltb6Z0ntDMTUQvqjci31A_S4aVh479q-dCe_rcJQ0d1K4w6pQV2l25pP1_470TRTWvG0hN2PUOSjdfu0XQQ9REETRjtXgYMa3M0IiKrzD8Sd2S2bAd-6m61Loa2hyHjhGyTPTfTfoh7KcvqwNCMch6ya98vQ2B_jFrcLnEia2lR2C_omN0DFsUKIs8xcah4Tfqg7VWqxtRe6kJrz4EdiQR9u=w908-h552-l75-ft
 
 Class Diagram
 ---------------
