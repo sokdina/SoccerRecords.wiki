@@ -25,7 +25,7 @@ The scope of this system is to keep track of soccer teams, their players, inform
 Use Case Diagram
 ---------------
 
-https://cloud.githubusercontent.com/assets/22326896/19699655/5d71b7c8-9b1e-11e6-9aa0-776478b32d6a.PNG
+![use case](https://cloud.githubusercontent.com/assets/22326896/19699707/9bb79d72-9b1e-11e6-9ca6-b471110e3e53.PNG)
 
 Class Diagram
 ---------------
