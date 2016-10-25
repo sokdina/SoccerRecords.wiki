@@ -12,7 +12,7 @@ The main objective of the Soccer Records System is to provide information about 
 2. Scope of the project
 3. Use case diagram 
 4. Class diagram 
-5. Tool and framework
+5. Tools and framework
 
 Introduction
 ----------------
@@ -30,3 +30,6 @@ Class Diagram
 ---------------
 
 ![Class Diagram](https://api.genmymodel.com/projects/_vijegJVfEeaV_aDVlbMpKg/diagrams/_vil6wpVfEeaV_aDVlbMpKg/jpeg)
+
+Tools and Framework
+-----------------
