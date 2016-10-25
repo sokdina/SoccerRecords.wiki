@@ -1,4 +1,4 @@
-![use case](https://docs.google.com/document/d/1sIOUNNSmpzgx9KWC4I4XuJJ9oaqIhxhRvn6lLDmxXwQ/pub)# SoccerRecords System
+# SoccerRecords System
 
 The main objective of the Soccer Records System is to provide information about soccer teams, their players and a particular match between two teams. Users are able to get more information about:
 * Particular date and time of the match.
@@ -25,7 +25,7 @@ The scope of this system is to keep track of soccer teams, their players, inform
 Use Case Diagram
 ---------------
 
-
+![use case](https://docs.google.com/document/d/1sIOUNNSmpzgx9KWC4I4XuJJ9oaqIhxhRvn6lLDmxXwQ/pub)
 
 Class Diagram
 ---------------
