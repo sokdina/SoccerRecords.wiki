@@ -25,7 +25,6 @@ The scope of this system is to keep track of soccer teams, their players, inform
 Use Case Diagram
 ---------------
 
-![User Case](https://drive.google.com/drive/my-drive#)
 
 
 Class Diagram
