@@ -31,6 +31,8 @@ Class Diagram
 ---------------
 
 ![Class Diagram](https://api.genmymodel.com/projects/_vijegJVfEeaV_aDVlbMpKg/diagrams/_vil6wpVfEeaV_aDVlbMpKg/jpeg)
-
+![Class Diagram part 1](http://jsys.cz/images/pa165/classdiagram1.png)
+![Class Diagram part 2](http://jsys.cz/images/pa165/classdiagram2.png)
+![Class Diagram part 3](http://jsys.cz/images/pa165/classdiagram3.png)
 Tools and Framework
 -----------------
