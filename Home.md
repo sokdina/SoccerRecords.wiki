@@ -35,3 +35,9 @@ Class Diagram
 ![Class Diagram part 3](http://jsys.cz/images/pa165/classdiagram3.png)
 Tools and Framework
 -----------------
+
+1. Hibernate
+2. Spring Framework
+3. Derby Memory Database
+4. Mockito Test Case
+5. commons-logging
